@@ -6,12 +6,14 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct FitnessApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            SeededRoot()
         }
+        .modelContainer(for: [Exercise.self, WorkoutEntry.self, WorkoutPlan.self, PlanItem.self, Profile.self, WorkoutSession.self, SetEntry.self])
     }
 }

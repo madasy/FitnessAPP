@@ -55,7 +55,9 @@ struct PlanEditorView: View {
                 .frame(maxWidth: .infinity, alignment: .center)
         }
         .navigationTitle("Plan Editor")
+        #if os(iOS)
         .toolbar { EditButton() }
+        #endif
         .onAppear(perform: load)
         .onChange(of: isGym) { _, _ in load() }
         .onChange(of: selectedWeekday) { _, _ in loadRowsForDay() }

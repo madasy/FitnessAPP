@@ -6,19 +6,28 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            TodayWorkoutView()
+                .tabItem { Label("Today", systemImage: "sun.max") }
+            PlanView()
+                .tabItem { Label("Plan", systemImage: "list.bullet.rectangle") }
+            ActiveSessionView()
+                .tabItem { Label("Active", systemImage: "stopwatch") }
+            ExerciseLibraryView()
+                .tabItem { Label("Exercises", systemImage: "dumbbell.fill") }
+            InsightsView()
+                .tabItem { Label("Insights", systemImage: "chart.line.uptrend.xyaxis") }
+            NavigationStack { ProfileView() }
+                .tabItem { Label("Profile", systemImage: "person") }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: [Exercise.self, WorkoutEntry.self, WorkoutPlan.self, PlanItem.self, Profile.self, WorkoutSession.self, SetEntry.self], inMemory: true)
 }

@@ -41,7 +41,7 @@ struct WorkoutLoggerView: View {
                         Text("Weight (kg)")
                         Spacer()
                         TextField("0", value: $weight, format: .number)
-                            .keyboardType(.decimalPad)
+                            .applyDecimalPadIfAvailable()
                             .multilineTextAlignment(.trailing)
                     }
                 }
@@ -53,11 +53,19 @@ struct WorkoutLoggerView: View {
             }
             .navigationTitle("Log Workout")
             .toolbar {
+                #if os(iOS)
                 ToolbarItem(placement: .topBarTrailing) {
                     NavigationLink("History") {
                         historyList
                     }
                 }
+                #else
+                ToolbarItem {
+                    NavigationLink("History") {
+                        historyList
+                    }
+                }
+                #endif
             }
         }
     }
@@ -88,6 +96,17 @@ struct WorkoutLoggerView: View {
         let entry = WorkoutEntry(exercise: ex, sets: sets, reps: reps, weight: weight, isGym: isGym)
         modelContext.insert(entry)
         try? modelContext.save()
+    }
+}
+
+private extension View {
+    @ViewBuilder
+    func applyDecimalPadIfAvailable() -> some View {
+        #if os(iOS)
+        self.keyboardType(.decimalPad)
+        #else
+        self
+        #endif
     }
 }
 
