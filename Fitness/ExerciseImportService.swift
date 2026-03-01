@@ -1,6 +1,7 @@
 import Foundation
 import SwiftData
 import SwiftUI
+import Translation
 
 struct ExternalExercise: Codable {
     let name: String
@@ -251,6 +252,71 @@ struct ExerciseImportService {
             return count
         }
         return 0
+    }
+
+    // MARK: - Translation to German (iOS 18+)
+    @available(iOS 18.0, macOS 15.0, *)
+    @MainActor
+    static func translateDatabase(context: ModelContext, session: TranslationSession) async throws -> Int {
+        let existing = try context.fetch(FetchDescriptor<Exercise>())
+        guard !existing.isEmpty else { return 0 }
+
+        var translatedCount = 0
+        for ex in existing {
+            var modified = false
+            
+            // Translate Name
+            if let tr = try? await session.translate(ex.name) {
+                ex.name = tr.targetText
+                modified = true
+            }
+            
+            // Translate Category
+            if let cat = ex.category, let tr = try? await session.translate(cat) {
+                ex.category = tr.targetText
+                modified = true
+            }
+            
+            // Translate Cues
+            if let cues = ex.cues, !cues.isEmpty {
+                // Split by newline to preserve paragraph structure if possible, though a bulk string might be fine.
+                if let tr = try? await session.translate(cues) {
+                    ex.cues = tr.targetText
+                    modified = true
+                }
+            }
+            
+            // Translate Muscles
+            var newPrimary = [String]()
+            for m in ex.primaryMuscles {
+                if let tr = try? await session.translate(m) {
+                    newPrimary.append(tr.targetText)
+                    modified = true
+                } else {
+                    newPrimary.append(m)
+                }
+            }
+            ex.primaryMuscles = newPrimary
+
+            var newSecondary = [String]()
+            for m in ex.secondaryMuscles {
+                if let tr = try? await session.translate(m) {
+                    newSecondary.append(tr.targetText)
+                    modified = true
+                } else {
+                    newSecondary.append(m)
+                }
+            }
+            ex.secondaryMuscles = newSecondary
+            
+            if modified {
+                translatedCount += 1
+            }
+        }
+        
+        try context.save()
+        
+        return translatedCount
     }
 
     // MARK: - Resync (update existing, insert new, optionally delete missing)

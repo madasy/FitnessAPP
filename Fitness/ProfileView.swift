@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import Translation
 
 struct ProfileView: View {
     @Environment(\.modelContext) private var modelContext
@@ -12,6 +13,8 @@ struct ProfileView: View {
     @State private var sessionsPerWeek: Int = 3
     @State private var duration: Int = 60
     @State private var resyncMessage: String? = nil
+    @State private var isTranslating: Bool = false
+    @State private var translateConfiguration: TranslationSession.Configuration?
 
     @State private var currentStep = 0
     @State private var ageStr: String = ""
@@ -105,6 +108,24 @@ struct ProfileView: View {
                     }
                     Section("System") {
                         Button("Resync Exercise Library") { Task { await resync(deleteMissing: false) } }
+                        
+                        if #available(iOS 18.0, macOS 15.0, *) {
+                            Button(isTranslating ? "Translating..." : "Translate Database to German") {
+                                translateConfiguration = TranslationSession.Configuration(target: Locale.Language(identifier: "de"))
+                            }
+                            .disabled(isTranslating)
+                            .translationTask(translateConfiguration) { session in
+                                isTranslating = true
+                                do {
+                                    let count = try await ExerciseImportService.translateDatabase(context: modelContext, session: session)
+                                    resyncMessage = "Successfully translated \(count) exercises to German."
+                                } catch {
+                                    resyncMessage = "Translation failed: \(error.localizedDescription)"
+                                }
+                                isTranslating = false
+                                translateConfiguration = nil
+                            }
+                        }
                     }
                 }
             }

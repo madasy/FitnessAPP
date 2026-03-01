@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="Fitness/Fitness-InfoPlist.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.2" build-num="17C52"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>Fitness</source>
+        <target state="new">Fitness</target>
+        <note>Bundle name</note>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="Fitness/Localizable.xcstrings" source-language="en" target-language="en" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.2" build-num="17C52"/>
+    </header>
+    <body>
+      <trans-unit id="" xml:space="preserve">
+        <source/>
+        <target state="new"/>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld" xml:space="preserve">
+        <source>%lld</source>
+        <target state="new">%lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld sets" xml:space="preserve">
+        <source>%lld sets</source>
+        <target state="new">%lld sets</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld × %lld" xml:space="preserve">
+        <source>%1$lld × %2$lld</source>
+        <target state="new">%1$lld × %2$lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lldx%lld" xml:space="preserve">
+        <source>%1$lldx%2$lld</source>
+        <target state="new">%1$lldx%2$lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0" xml:space="preserve">
+        <source>0</source>
+        <target state="new">0</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="@ %lldkg" xml:space="preserve">
+        <source>@ %lldkg</source>
+        <target state="new">@ %lldkg</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="A quick 15 min blast." xml:space="preserve">
+        <source>A quick 15 min blast.</source>
+        <target state="new">A quick 15 min blast.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Actions" xml:space="preserve">
+        <source>Actions</source>
+        <target state="new">Actions</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active" xml:space="preserve">
+        <source>Active</source>
+        <target state="new">Active</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Active Session" xml:space="preserve">
+        <source>Active Session</source>
+        <target state="new">Active Session</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Activity Level" xml:space="preserve">
+        <source>Activity Level</source>
+        <target state="new">Activity Level</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Add Item" xml:space="preserve">
+        <source>Add Item</source>
+        <target state="new">Add Item</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Add Set" xml:space="preserve">
+        <source>Add Set</source>
+        <target state="new">Add Set</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Add items for this day." xml:space="preserve">
+        <source>Add items for this day.</source>
+        <target state="new">Add items for this day.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Age" xml:space="preserve">
+        <source>Age</source>
+        <target state="new">Age</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Available Equipment" xml:space="preserve">
+        <source>Available Equipment</source>
+        <target state="new">Available Equipment</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Avoid" xml:space="preserve">
+        <source>Avoid</source>
+        <target state="new">Avoid</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Back" xml:space="preserve">
+        <source>Back</source>
+        <target state="new">Back</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cancel" xml:space="preserve">
+        <source>Cancel</source>
+        <target state="new">Cancel</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Category" xml:space="preserve">
+        <source>Category</source>
+        <target state="new">Category</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Clear Filters" xml:space="preserve">
+        <source>Clear Filters</source>
+        <target state="new">Clear Filters</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Close" xml:space="preserve">
+        <source>Close</source>
+        <target state="new">Close</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cues" xml:space="preserve">
+        <source>Cues</source>
+        <target state="new">Cues</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Current" xml:space="preserve">
+        <source>Current</source>
+        <target state="new">Current</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Date" xml:space="preserve">
+        <source>Date</source>
+        <target state="new">Date</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Day" xml:space="preserve">
+        <source>Day</source>
+        <target state="new">Day</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Description" xml:space="preserve">
+        <source>Description</source>
+        <target state="new">Description</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Details" xml:space="preserve">
+        <source>Details</source>
+        <target state="new">Details</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Done" xml:space="preserve">
+        <source>Done</source>
+        <target state="new">Done</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="E.g. Barbell,Dumbbells,None" xml:space="preserve">
+        <source>E.g. Barbell,Dumbbells,None</source>
+        <target state="new">E.g. Barbell,Dumbbells,None</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Edit Plan" xml:space="preserve">
+        <source>Edit Plan</source>
+        <target state="new">Edit Plan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Equipment" xml:space="preserve">
+        <source>Equipment</source>
+        <target state="new">Equipment</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Error" xml:space="preserve">
+        <source>Error</source>
+        <target state="new">Error</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Exercise" xml:space="preserve">
+        <source>Exercise</source>
+        <target state="new">Exercise</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Exercises" xml:space="preserve">
+        <source>Exercises</source>
+        <target state="new">Exercises</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Experience Level" xml:space="preserve">
+        <source>Experience Level</source>
+        <target state="new">Experience Level</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Finish &amp; Save" xml:space="preserve">
+        <source>Finish &amp; Save</source>
+        <target state="new">Finish &amp; Save</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Finish Workout" xml:space="preserve">
+        <source>Finish Workout</source>
+        <target state="new">Finish Workout</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Force" xml:space="preserve">
+        <source>Force</source>
+        <target state="new">Force</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Form Cues:" xml:space="preserve">
+        <source>Form Cues:</source>
+        <target state="new">Form Cues:</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Generate 4-Week Plan" xml:space="preserve">
+        <source>Generate 4-Week Plan</source>
+        <target state="new">Generate 4-Week Plan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Generate a 4-week plan preview to see your roadmap." xml:space="preserve">
+        <source>Generate a 4-week plan preview to see your roadmap.</source>
+        <target state="new">Generate a 4-week plan preview to see your roadmap.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Goal" xml:space="preserve">
+        <source>Goal</source>
+        <target state="new">Goal</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gym" xml:space="preserve">
+        <source>Gym</source>
+        <target state="new">Gym</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Height (cm)" xml:space="preserve">
+        <source>Height (cm)</source>
+        <target state="new">Height (cm)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Heute schnell" xml:space="preserve">
+        <source>Heute schnell</source>
+        <target state="new">Heute schnell</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="History" xml:space="preserve">
+        <source>History</source>
+        <target state="new">History</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Home" xml:space="preserve">
+        <source>Home</source>
+        <target state="new">Home</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Images" xml:space="preserve">
+        <source>Images</source>
+        <target state="new">Images</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Import from Bundle" xml:space="preserve">
+        <source>Import from Bundle</source>
+        <target state="new">Import from Bundle</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Injuries or Limitations" xml:space="preserve">
+        <source>Injuries or Limitations</source>
+        <target state="new">Injuries or Limitations</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Insights" xml:space="preserve">
+        <source>Insights</source>
+        <target state="new">Insights</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Last: %lldx%lld @ %lldkg" xml:space="preserve">
+        <source>Last: %1$lldx%2$lld @ %3$lldkg</source>
+        <target state="new">Last: %1$lldx%2$lld @ %3$lldkg</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Level" xml:space="preserve">
+        <source>Level</source>
+        <target state="new">Level</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Level: %@ • Goal: %@" xml:space="preserve">
+        <source>Level: %1$@ • Goal: %2$@</source>
+        <target state="new">Level: %1$@ • Goal: %2$@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Little time?" xml:space="preserve">
+        <source>Little time?</source>
+        <target state="new">Little time?</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Location" xml:space="preserve">
+        <source>Location</source>
+        <target state="new">Location</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Log Set" xml:space="preserve">
+        <source>Log Set</source>
+        <target state="new">Log Set</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Log Workout" xml:space="preserve">
+        <source>Log Workout</source>
+        <target state="new">Log Workout</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Log workouts to see trends." xml:space="preserve">
+        <source>Log workouts to see trends.</source>
+        <target state="new">Log workouts to see trends.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Mechanic" xml:space="preserve">
+        <source>Mechanic</source>
+        <target state="new">Mechanic</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Mode" xml:space="preserve">
+        <source>Mode</source>
+        <target state="new">Mode</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Mode &amp; Day" xml:space="preserve">
+        <source>Mode &amp; Day</source>
+        <target state="new">Mode &amp; Day</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Muscles" xml:space="preserve">
+        <source>Muscles</source>
+        <target state="new">Muscles</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Next" xml:space="preserve">
+        <source>Next</source>
+        <target state="new">Next</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Next Exercise" xml:space="preserve">
+        <source>Next Exercise</source>
+        <target state="new">Next Exercise</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Next set coming up" xml:space="preserve">
+        <source>Next set coming up</source>
+        <target state="new">Next set coming up</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="No plan for today. Head to the Plan tab to create your timeline, or tap the generator above for a quick blast." xml:space="preserve">
+        <source>No plan for today. Head to the Plan tab to create your timeline, or tap the generator above for a quick blast.</source>
+        <target state="new">No plan for today. Head to the Plan tab to create your timeline, or tap the generator above for a quick blast.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="No specific description available for this exercise." xml:space="preserve">
+        <source>No specific description available for this exercise.</source>
+        <target state="new">No specific description available for this exercise.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Nutrition Tracking" xml:space="preserve">
+        <source>Nutrition Tracking</source>
+        <target state="new">Nutrition Tracking</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="OK" xml:space="preserve">
+        <source>OK</source>
+        <target state="new">OK</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Optional (e.g. Bad knees)" xml:space="preserve">
+        <source>Optional (e.g. Bad knees)</source>
+        <target state="new">Optional (e.g. Bad knees)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Overview" xml:space="preserve">
+        <source>Overview</source>
+        <target state="new">Overview</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Physical Basics" xml:space="preserve">
+        <source>Physical Basics</source>
+        <target state="new">Physical Basics</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Plan" xml:space="preserve">
+        <source>Plan</source>
+        <target state="new">Plan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Plan Editor" xml:space="preserve">
+        <source>Plan Editor</source>
+        <target state="new">Plan Editor</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Planner" xml:space="preserve">
+        <source>Planner</source>
+        <target state="new">Planner</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Primary Goal" xml:space="preserve">
+        <source>Primary Goal</source>
+        <target state="new">Primary Goal</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Profile" xml:space="preserve">
+        <source>Profile</source>
+        <target state="new">Profile</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Profile Setup" xml:space="preserve">
+        <source>Profile Setup</source>
+        <target state="new">Profile Setup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="RPE (Exertion)" xml:space="preserve">
+        <source>RPE (Exertion)</source>
+        <target state="new">RPE (Exertion)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Read Description" xml:space="preserve">
+        <source>Read Description</source>
+        <target state="new">Read Description</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Reps" xml:space="preserve">
+        <source>Reps</source>
+        <target state="new">Reps</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Reps: %lld" xml:space="preserve">
+        <source>Reps: %lld</source>
+        <target state="new">Reps: %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Resting" xml:space="preserve">
+        <source>Resting</source>
+        <target state="new">Resting</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Resync" xml:space="preserve">
+        <source>Resync</source>
+        <target state="new">Resync</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Resync Exercise Library" xml:space="preserve">
+        <source>Resync Exercise Library</source>
+        <target state="new">Resync Exercise Library</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Save" xml:space="preserve">
+        <source>Save</source>
+        <target state="new">Save</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Save Session" xml:space="preserve">
+        <source>Save Session</source>
+        <target state="new">Save Session</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Save to Dashboard" xml:space="preserve">
+        <source>Save to Dashboard</source>
+        <target state="new">Save to Dashboard</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Score" xml:space="preserve">
+        <source>Score</source>
+        <target state="new">Score</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Secondary" xml:space="preserve">
+        <source>Secondary</source>
+        <target state="new">Secondary</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Select" xml:space="preserve">
+        <source>Select</source>
+        <target state="new">Select</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Select exercise" xml:space="preserve">
+        <source>Select exercise</source>
+        <target state="new">Select exercise</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Session Saved" xml:space="preserve">
+        <source>Session Saved</source>
+        <target state="new">Session Saved</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Session Type" xml:space="preserve">
+        <source>Session Type</source>
+        <target state="new">Session Type</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Session duration: %lld min" xml:space="preserve">
+        <source>Session duration: %lld min</source>
+        <target state="new">Session duration: %lld min</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sessions per week: %lld" xml:space="preserve">
+        <source>Sessions per week: %lld</source>
+        <target state="new">Sessions per week: %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sessions/week" xml:space="preserve">
+        <source>Sessions/week</source>
+        <target state="new">Sessions/week</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Set %lld" xml:space="preserve">
+        <source>Set %lld</source>
+        <target state="new">Set %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sets" xml:space="preserve">
+        <source>Sets</source>
+        <target state="new">Sets</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sets: %lld" xml:space="preserve">
+        <source>Sets: %lld</source>
+        <target state="new">Sets: %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Skip Exercise" xml:space="preserve">
+        <source>Skip Exercise</source>
+        <target state="new">Skip Exercise</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Split" xml:space="preserve">
+        <source>Split</source>
+        <target state="new">Split</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Start" xml:space="preserve">
+        <source>Start</source>
+        <target state="new">Start</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="System" xml:space="preserve">
+        <source>System</source>
+        <target state="new">System</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tags" xml:space="preserve">
+        <source>Tags</source>
+        <target state="new">Tags</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Today" xml:space="preserve">
+        <source>Today</source>
+        <target state="new">Today</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Sets (Weight x Reps)" xml:space="preserve">
+        <source>Top Sets (Weight x Reps)</source>
+        <target state="new">Top Sets (Weight x Reps)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Training Plan" xml:space="preserve">
+        <source>Training Plan</source>
+        <target state="new">Training Plan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Translate Database to German" xml:space="preserve">
+        <source>Translate Database to German</source>
+        <target state="new">Translate Database to German</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Translating..." xml:space="preserve">
+        <source>Translating...</source>
+        <target state="new">Translating...</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Use on-device AI (beta)" xml:space="preserve">
+        <source>Use on-device AI (beta)</source>
+        <target state="new">Use on-device AI (beta)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Volume" xml:space="preserve">
+        <source>Volume</source>
+        <target state="new">Volume</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Volume by Day" xml:space="preserve">
+        <source>Volume by Day</source>
+        <target state="new">Volume by Day</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Warum dieser Plan?" xml:space="preserve">
+        <source>Warum dieser Plan?</source>
+        <target state="new">Warum dieser Plan?</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Weekly Plan" xml:space="preserve">
+        <source>Weekly Plan</source>
+        <target state="new">Weekly Plan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Weight (kg)" xml:space="preserve">
+        <source>Weight (kg)</source>
+        <target state="new">Weight (kg)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Workout" xml:space="preserve">
+        <source>Workout</source>
+        <target state="new">Workout</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Workout Overview" xml:space="preserve">
+        <source>Workout Overview</source>
+        <target state="new">Workout Overview</target>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

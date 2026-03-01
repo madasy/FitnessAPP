@@ -1,0 +1,397 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    "@ %lldkg" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld × %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld × %2$lld"
+          }
+        }
+      }
+    },
+    "%lld sets" : {
+
+    },
+    "%lldx%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lldx%2$lld"
+          }
+        }
+      }
+    },
+    "0" : {
+
+    },
+    "A quick 15 min blast." : {
+
+    },
+    "Actions" : {
+
+    },
+    "Active" : {
+
+    },
+    "Active Session" : {
+
+    },
+    "Activity Level" : {
+
+    },
+    "Add Item" : {
+
+    },
+    "Add items for this day." : {
+
+    },
+    "Add Set" : {
+
+    },
+    "Age" : {
+
+    },
+    "Available Equipment" : {
+
+    },
+    "Avoid" : {
+
+    },
+    "Back" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Category" : {
+
+    },
+    "Clear Filters" : {
+
+    },
+    "Close" : {
+
+    },
+    "Cues" : {
+
+    },
+    "Current" : {
+
+    },
+    "Date" : {
+
+    },
+    "Day" : {
+
+    },
+    "Description" : {
+
+    },
+    "Details" : {
+
+    },
+    "Done" : {
+
+    },
+    "E.g. Barbell,Dumbbells,None" : {
+
+    },
+    "Edit Plan" : {
+
+    },
+    "Equipment" : {
+
+    },
+    "Error" : {
+
+    },
+    "Exercise" : {
+
+    },
+    "Exercises" : {
+
+    },
+    "Experience Level" : {
+
+    },
+    "Finish & Save" : {
+
+    },
+    "Finish Workout" : {
+
+    },
+    "Force" : {
+
+    },
+    "Form Cues:" : {
+
+    },
+    "Generate 4-Week Plan" : {
+
+    },
+    "Generate a 4-week plan preview to see your roadmap." : {
+
+    },
+    "Goal" : {
+
+    },
+    "Gym" : {
+
+    },
+    "Height (cm)" : {
+
+    },
+    "Heute schnell" : {
+
+    },
+    "History" : {
+
+    },
+    "Home" : {
+
+    },
+    "Images" : {
+
+    },
+    "Import from Bundle" : {
+
+    },
+    "Injuries or Limitations" : {
+
+    },
+    "Insights" : {
+
+    },
+    "Last: %lldx%lld @ %lldkg" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Last: %1$lldx%2$lld @ %3$lldkg"
+          }
+        }
+      }
+    },
+    "Level" : {
+
+    },
+    "Level: %@ • Goal: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Level: %1$@ • Goal: %2$@"
+          }
+        }
+      }
+    },
+    "Little time?" : {
+
+    },
+    "Location" : {
+
+    },
+    "Log Set" : {
+
+    },
+    "Log Workout" : {
+
+    },
+    "Log workouts to see trends." : {
+
+    },
+    "Mechanic" : {
+
+    },
+    "Mode" : {
+
+    },
+    "Mode & Day" : {
+
+    },
+    "Muscles" : {
+
+    },
+    "Next" : {
+
+    },
+    "Next Exercise" : {
+
+    },
+    "Next set coming up" : {
+
+    },
+    "No plan for today. Head to the Plan tab to create your timeline, or tap the generator above for a quick blast." : {
+
+    },
+    "No specific description available for this exercise." : {
+
+    },
+    "Nutrition Tracking" : {
+
+    },
+    "OK" : {
+
+    },
+    "Optional (e.g. Bad knees)" : {
+
+    },
+    "Overview" : {
+
+    },
+    "Physical Basics" : {
+
+    },
+    "Plan" : {
+
+    },
+    "Plan Editor" : {
+
+    },
+    "Planner" : {
+
+    },
+    "Primary Goal" : {
+
+    },
+    "Profile" : {
+
+    },
+    "Profile Setup" : {
+
+    },
+    "Read Description" : {
+
+    },
+    "Reps" : {
+
+    },
+    "Reps: %lld" : {
+
+    },
+    "Resting" : {
+
+    },
+    "Resync" : {
+
+    },
+    "Resync Exercise Library" : {
+
+    },
+    "RPE (Exertion)" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save Session" : {
+
+    },
+    "Save to Dashboard" : {
+
+    },
+    "Score" : {
+
+    },
+    "Secondary" : {
+
+    },
+    "Select" : {
+
+    },
+    "Select exercise" : {
+
+    },
+    "Session duration: %lld min" : {
+
+    },
+    "Session Saved" : {
+
+    },
+    "Session Type" : {
+
+    },
+    "Sessions per week: %lld" : {
+
+    },
+    "Sessions/week" : {
+
+    },
+    "Set %lld" : {
+
+    },
+    "Sets" : {
+
+    },
+    "Sets: %lld" : {
+
+    },
+    "Skip Exercise" : {
+
+    },
+    "Split" : {
+
+    },
+    "Start" : {
+
+    },
+    "System" : {
+
+    },
+    "Tags" : {
+
+    },
+    "Today" : {
+
+    },
+    "Top Sets (Weight x Reps)" : {
+
+    },
+    "Training Plan" : {
+
+    },
+    "Translate Database to German" : {
+
+    },
+    "Translating..." : {
+
+    },
+    "Use on-device AI (beta)" : {
+
+    },
+    "Volume" : {
+
+    },
+    "Volume by Day" : {
+
+    },
+    "Warum dieser Plan?" : {
+
+    },
+    "Weekly Plan" : {
+
+    },
+    "Weight (kg)" : {
+
+    },
+    "Workout" : {
+
+    },
+    "Workout Overview" : {
+
+    }
+  },
+  "version" : "1.0"
+}

@@ -218,7 +218,7 @@ struct OptimizerService {
         switch max(1, min(7, sessionsPerWeek)) {
         case 2: return [2, 5]            // Mon, Thu
         case 3: return [2, 4, 6]         // Mon, Wed, Fri
-        case 4: return [2, 3, 5, 6]      // Mon, Tue, Thu, Fri
+        case 4: return [2, 3, 5, 6]      // Mon, Wed, Fri, Sat
         case 5: return [2, 3, 4, 6, 7]   // Mon, Tue, Wed, Fri, Sat
         case 6: return [2, 3, 4, 5, 6, 7]
         default: return [2]
